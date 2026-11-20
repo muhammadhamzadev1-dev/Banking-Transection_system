@@ -1,0 +1,27 @@
+{
+  "name": "banking-system-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/muhammadhamzadev1-dev/Banking-system-app.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/muhammadhamzadev1-dev/Banking-system-app/issues"
+  },
+  "homepage": "https://github.com/muhammadhamzadev1-dev/Banking-system-app#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.12.2",
+    "nodemon": "^3.1.14"
+  }
+}
