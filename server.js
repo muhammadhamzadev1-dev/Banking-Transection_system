@@ -1,8 +1,10 @@
-import app from './src/index.js';
-import ConnectDB from './src/config/db.js';
-const PORT = process.env.PORT || 3000;
+import app from "./src/app.js";
+import dotenv from "dotenv";
+import connectToDB from "./src/config/db.js";
+const port = process.env.PORT || 3000;
+dotenv.config();
+connectToDB();
 
-app.listen(PORT, () => {
-  console.log(`Server is running on port http://localhost:${PORT}`);
+app.listen(port, () => {
+  console.log(`App is running on PORT http//localhost:${port}`);
 });
-
