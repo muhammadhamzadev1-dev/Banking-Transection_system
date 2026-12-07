@@ -22,6 +22,7 @@ const UserSchema = new mongoose.Schema(
       type: String,
       required: [true, "Password is required"],
       minLength: [6, "password most be more then 6 characture"],
+      select: false,
     },
   },
   { timestamps: true },

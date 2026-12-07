@@ -39,7 +39,7 @@ async function userRegisterController(req, res) {
 async function userLoginController(req, res) {
   try {
     const { email, password } = req.body;
-    const user = await userModel.findOne({ email });
+    const user = await userModel.findOne({ email }).select("password");
     if (!user) {
       return res.status(401).json({
         message: "email or password is inValid",
